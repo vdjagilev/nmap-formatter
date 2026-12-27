@@ -3,7 +3,7 @@ module github.com/vdjagilev/nmap-formatter/v3
 go 1.26.0
 
 require (
-	github.com/expr-lang/expr v1.17.8
+	github.com/expr-lang/expr v1.18.2
 	github.com/google/uuid v1.6.0
 	github.com/mattn/go-sqlite3 v1.14.44
 	github.com/spf13/cobra v1.10.2
